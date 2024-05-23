@@ -46,7 +46,7 @@
  - `VirtuallyDerivedFrom<T, BSAE...>` - check if the origin of `T` inherits all `BASE` types _virtually_.
  - `BinaryCompatible<T1, TN...> - check if types are `Related` and of the same size.
  - `Slab<T...>` - true if all `T` aren't pointers, have no extents with [], and aren't references.
- - `Decayed<T...>` - checks whether all `T` are fully decayed, with all their references, pointers and extents stripped away.
+ - `Decayed<T...>` - checks whether all `T` are fully decayed down to their [[origin types|Origin Type]], with all their references, pointers and extents stripped away.
  - `NotDecayed<T...>` - checks whether all `T` are not fully decayed, having a reference, pointer, or extent.
  - `Void<T...>` and `TypeErased<T...>` - checks whether all `T` are [void types](https://en.cppreference.com/w/cpp/types/is_void).
  - `Data<T...>`, `DenseData<T...>`, `SparseData<T...>`, `DataReference<T...>` - checks whether all `T` are NOT [void types](https://en.cppreference.com/w/cpp/types/is_void).
