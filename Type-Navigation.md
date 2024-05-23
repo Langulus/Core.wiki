@@ -19,7 +19,7 @@ On the other hand, if `T` ends up sparse, we will remove the reference (`Deref<T
  - `Deext<T>` - acts as [`std::remove_extent_t`](https://en.cppreference.com/w/cpp/types/remove_extent). Removes the topmost bounded array extent ([x]) of `T`.
  - `Decay<T>` - strip a typename to its [[origin type|Origin Type]], removing all nested qualifiers, pointers, extents, and references.
  - `Fake<T>()` - same as [`std::declval`](https://en.cppreference.com/w/cpp/utility/declval), but more intuitively named. Useful to create a 'fake' reference to type `T` in unevaluated contexts.
- - `Conditional<CONDITION, TRUE_T, FALSE_T> - acts as [`std::conditional_t`](https://en.cppreference.com/w/cpp/types/conditional) - useful to select a type by a compile-time condition.
+ - `Conditional<CONDITION, TRUE_T, FALSE_T>` - acts as [`std::conditional_t`](https://en.cppreference.com/w/cpp/types/conditional) - useful to select a type by a compile-time condition.
  - `ExtentOf<T>` - extracts the size of the topmost bounded array. Will always give 1 for non-array types (including unbounded array pointers). See [`std::extent_v`](https://en.cppreference.com/w/cpp/types/extent).
  - `DecvqAll<T>` - strip all qualifiers on all levels of indirection, while preserving the indirections themselves: `const volatile void * const * const` becomes just `void**`.
  - `DecvqCast(T&) -> DecvqAll<T>&` - function that performs a `DecvqAll` on a reference.
