@@ -1,4 +1,4 @@
-The following CMake options will be available for you, if you've added (or opened) Langulus::Core to your project tree.
+The following CMake options will be available for you, if you've added (or opened) Langulus::Core or any other Langulus library.
 They are color coded, green being 100% supported and tested. Some options affect multiple libraries that inherit Langulus::Core.
 
  - :white_check_mark:**LANGULUS_SHARED_LIBRARIES** - Will build shared Langulus libraries (DLL/SO) if enabled. True by default. This wouldn't affect anything else, except Langulus targets.
