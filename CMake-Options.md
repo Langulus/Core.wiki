@@ -15,6 +15,7 @@ They are color coded, green being 100% supported and tested. Some options affect
  - :x:**LANGULUS_FEATURE_UNICODE** - Provides UTF8, UTF16, UTF32 tools and conversions for all Langulus text containers (WIP). This option will affect only [Langulus::Anyness library](https://github.com/Langulus/Anyness).
  - :x:**LANGULUS_FEATURE_COMPRESSION** - Provides memory compression for use with Langulus containers (WIP). This option will affect only [Langulus::Anyness library](https://github.com/Langulus/Anyness).
  - :x:**LANGULUS_FEATURE_ENCRYPTION** - Allows for memory encryption for use with Langulus containers (WIP). This option will affect only [Langulus::Anyness library](https://github.com/Langulus/Anyness).
+ - :x:**LANGULUS_PRECISION** - Decides what the default floating number format would be (WIP). Currently only `float` is tested and the option doesn't really do anything.
 
 Some additional but less relevant [Langulus::Logger](https://github.com/Langulus/Logger) configuration options:
  - :white_check_mark:**LANGULUS_LOGGER_ENABLE_FATALERRORS** - Enables fatal error logging via `Logger::Fatal(...)`. Enabled by default.
