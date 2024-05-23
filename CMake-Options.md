@@ -25,7 +25,7 @@ Some additional but less relevant [Langulus::Logger](https://github.com/Langulus
  - :x:**LANGULUS_LOGGER_ENABLE_PROMPTS** - Enables user input prompts via `Logger::Prompt(...)`, as well as the possibility for (blocking) console input, or modal dialogs that require user input. Not implemented yet.
  - :white_check_mark:**LANGULUS_LOGGER_ENABLE_VERBOSE** - Enables verbose logging via `Logger::Verbose(...)`. Enabled by default only for debug builds.
  - :white_check_mark:**LANGULUS_LOGGER_ENABLE_SPECIALS** - Enables special message (a.k.a. just purple and more visible verbose messages) logging via `Logger::Special(...)`. Enabled by default only for debug builds.
- - :white_check_mark:**LANGULUS_LOGGER_ENABLE_FLOWS** - Enables flow logging (messages associated with executing scripts) via `Logger::Flow(...)`. Enabled by default only for debug builds.
+ - :white_check_mark:**LANGULUS_LOGGER_ENABLE_FLOWS** - Enables flow logging (messages associated with executing scripts) via `Logger::Flow(...)`. Enabled by default only for debug builds. Extensively used by [Langulus::Flow](https://github.com/Langulus/Flow).
  - :white_check_mark:**LANGULUS_LOGGER_ENABLE_INPUTS** - Enables input event logging via `Logger::Input(...)`. Enabled by default only for debug builds.
  - :white_check_mark:**LANGULUS_LOGGER_ENABLE_NETWORKS** - Enables network logging via `Logger::Network(...)`. Enabled by default only for debug builds.
  - :white_check_mark:**LANGULUS_LOGGER_ENABLE_OS** - Enables OS event logging via `Logger::OS(...)`. Enabled by default only for debug builds.
