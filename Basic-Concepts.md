@@ -13,8 +13,8 @@
  - `Function<T...>` - true if all `T` are raw function signatures. See [`std::is_function_v`](https://en.cppreference.com/w/cpp/types/is_function)
  - `Sparse<T...>` - true if all `T` are pointers or bounded arrays. References will be ignored.
  - `Dense<T...>` - true if all `T` are not pointers, nor bounded arrays. References will be ignored.
- - `Reference<T...> - true if all `T` are references.
- - `NotReference<T...> - true if all `T` are NOT references.
+ - `Reference<T...>` - true if all `T` are references.
+ - `NotReference<T...>` - true if all `T` are NOT references.
  - `Aggregate<T...>` - true if all `T` are [aggregate types](https://en.cppreference.com/w/cpp/types/is_aggregate). References will be ignored.
  - `NotAggregate<T...>` - true if all `T` are NOT [aggregate types](https://en.cppreference.com/w/cpp/types/is_aggregate). References will be ignored.
  - `Constant<T...>` - true if all `T` are `const` on the top-most indirection. References will be ignored.
