@@ -44,7 +44,7 @@
  - `DerivedFrom<T, BASE...>` - check if the origin of `T` inherits all `BASE` types.
  - `Related<T1, TN...>` - check if the origin of `T1` inherits all `TN` types, or vice versa.
  - `VirtuallyDerivedFrom<T, BSAE...>` - check if the origin of `T` inherits all `BASE` types _virtually_.
- - `BinaryCompatible<T1, TN...> - check if types are `Related` and of the same size.
+ - `BinaryCompatible<T1, TN...>` - check if types are `Related` and of the same size.
  - `Slab<T...>` - true if all `T` aren't pointers, have no extents with [], and aren't references.
  - `Decayed<T...>` - checks whether all `T` are fully decayed down to their [[origin types|Origin Type]], with all their references, pointers and extents stripped away.
  - `NotDecayed<T...>` - checks whether all `T` are not fully decayed, having a reference, pointer, or extent.
